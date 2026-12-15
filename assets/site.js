@@ -53,6 +53,8 @@ document.addEventListener('keydown',event=>{
 const spotlight=document.querySelector('.spotlight');
 if(spotlight){
   spotlight.hidden=false;
+  const carousel=spotlight.closest('.carousel-bar');
+  carousel.hidden=false;
   const slots=[...spotlight.querySelectorAll('.slot')];
   const hero=document.querySelector('.hero');
   const art=document.querySelector('.hero-art .art');
@@ -61,6 +63,7 @@ if(spotlight){
   function select(index){
     if(index===active) return;
     active=index;
+    document.querySelector('#slide-current').textContent=String(index+1).padStart(2,'0');
     const slot=slots[index], current=++revision;
     const {featureTitle,featureId,featureImage,featureSlug,featureAccent}=slot.dataset;
     hero.style.setProperty('--game',featureAccent);
@@ -84,6 +87,20 @@ if(spotlight){
     img.addEventListener('error',()=>{if(current===revision&&previous)previous.remove();},{once:true});
     img.src=featureImage;
   }
+  const step=(by)=>select((active+by+slots.length)%slots.length);
+  for(const arrow of carousel.querySelectorAll('[data-step]')) arrow.addEventListener('click',()=>step(Number(arrow.dataset.step)));
+  let start=null;
+  hero.addEventListener('pointerdown',event=>{
+    if(event.pointerType!=='touch'||event.target.closest('a,button'))return;
+    start={id:event.pointerId,x:event.clientX,y:event.clientY};
+  });
+  hero.addEventListener('pointercancel',()=>{start=null;});
+  hero.addEventListener('pointerup',event=>{
+    if(!start||start.id!==event.pointerId)return;
+    const dx=event.clientX-start.x,dy=event.clientY-start.y;
+    start=null;
+    if(Math.abs(dx)>=42&&Math.abs(dx)>Math.abs(dy)*1.5)step(dx<0?1:-1);
+  });
   slots.forEach((s,i)=>s.addEventListener('click',()=>select(i)));
   spotlight.addEventListener('keydown',event=>{
     if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(event.key))return;
