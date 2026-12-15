@@ -335,6 +335,420 @@
                 "expected": "CCCCCCCCCC"
               }
             ]
+          },
+          {
+            "name": "Permanent Star (P1 Only)",
+            "description": "Permanent star invincibility for P1.",
+            "memory": [
+              {
+                "offset": "2D7EBD0",
+                "absolute": false,
+                "on": "E991FDB00E",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "1188E966",
+                "absolute": false,
+                "on": "488B074885C00F8487E5FFFF488B8878010000E90ED8FFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1188C18C",
+                "absolute": false,
+                "on": "4885C90F84640D0000488B5110E98E67FFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1188292C",
+                "absolute": false,
+                "on": "4885D20F84C4A50000837A1400E9EE9FFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1187C92C",
+                "absolute": false,
+                "on": "0F85C7050100488B8858010000E9EF200000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1187EA2D",
+                "absolute": false,
+                "on": "4885C90F84C3E4000083494001E9B0E40000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1188CEEF",
+                "absolute": false,
+                "on": "C78190010000C2010000E9D1DEFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1188ADCF",
+                "absolute": false,
+                "on": "554889E54157E9FC3D4FF1",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "No Offroad Slowdown (P1 Only)",
+            "description": "No offroad slowdown for P1.",
+            "memory": [
+              {
+                "offset": "DF853F0",
+                "absolute": false,
+                "on": "E9DBB48F03",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "118808D0",
+                "absolute": false,
+                "on": "488B074885C0E975EAE3FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "116BF350",
+                "absolute": false,
+                "on": "0F8474DF5FFEE995FFFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "116BF2F0",
+                "absolute": false,
+                "on": "488B88780100004885C9E9C171DAFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "114664C0",
+                "absolute": false,
+                "on": "0F84046E85FE488B5110E9D1FBFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "114660A0",
+                "absolute": false,
+                "on": "4885D20F84217285FEE9F2D0A1FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "10E831A0",
+                "absolute": false,
+                "on": "837A14000F8520A1E3FEE9F1A639FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1021D8A0",
+                "absolute": false,
+                "on": "488B88600100004885C9E92144AAFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "FCC1CD0",
+                "absolute": false,
+                "on": "0F8484FEFFFFE935FFFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "FCC1C10",
+                "absolute": false,
+                "on": "C7819802000000000000E931FFFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "FCC1B50",
+                "absolute": false,
+                "on": "C7819C02000000000000E931FFFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "FCC1A90",
+                "absolute": false,
+                "on": "488B8878010000E934FFFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "FCC19D0",
+                "absolute": false,
+                "on": "C7819000000001000000E9E1B8FFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "FCBD2C0",
+                "absolute": false,
+                "on": "C781940000000A000000E9010BEBFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "FB6DDD0",
+                "absolute": false,
+                "on": "554889E54157E91B7641FE",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Slow COM",
+            "description": "COM racers are slower.",
+            "memory": [
+              {
+                "offset": "2D901B0",
+                "absolute": false,
+                "on": "E9ABE6BA0C",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "F93E860",
+                "absolute": false,
+                "on": "488B074885C0E9E5DFFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "F93C850",
+                "absolute": false,
+                "on": "0F84B498E0FA488B4018E9F1BAF3FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "F878350",
+                "absolute": false,
+                "on": "4885C00F84B1DDECFAE9724B17FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "E9ECED0",
+                "absolute": false,
+                "on": "488B88780100004885C9E9F127ECFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "E8AF6D0",
+                "absolute": false,
+                "on": "0F84346AE9FB488B5110E9B188FDFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "E887F90",
+                "absolute": false,
+                "on": "4885D20F8471E1EBFBE9B2B1FCFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "E853150",
+                "absolute": false,
+                "on": "837A14FF0F85B02FEFFBE96177F1FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "E76A8C0",
+                "absolute": false,
+                "on": "F7821001000008000000E9A118F7FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "E6DC170",
+                "absolute": false,
+                "on": "0F84949F06FCE9C564E6FE",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "D542640",
+                "absolute": false,
+                "on": "488B88580100004885C9E9E1ECFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "D541330",
+                "absolute": false,
+                "on": "0F84D44D20FD488B4938E9E1A720FD",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "A74BB20",
+                "absolute": false,
+                "on": "4885C90F84E1A5FFFFE9C2E6FFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "A74A1F0",
+                "absolute": false,
+                "on": "83491801C741243C000000E960F6FFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "A749860",
+                "absolute": false,
+                "on": "C7413000000000E9E4D1FFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "A746A50",
+                "absolute": false,
+                "on": "C781CC0000003333333FE9A1F6FFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "A746100",
+                "absolute": false,
+                "on": "C781D00000000000803FE9E1EAFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "A744BF0",
+                "absolute": false,
+                "on": "554889E54157E9BBB564F8",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Fast Respawn",
+            "description": "Fast Lakitu respawn.",
+            "memory": [
+              {
+                "offset": "A52AA80",
+                "absolute": false,
+                "on": "E9AB65F504",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "F481030",
+                "absolute": false,
+                "on": "488B074885C0E9F5829AFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "EE29330",
+                "absolute": false,
+                "on": "0F84A4F4E9FFE995F4E9FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "ECC87D0",
+                "absolute": false,
+                "on": "C780BC00000001000000E981BBF2FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "EBF4360",
+                "absolute": false,
+                "on": "554889E54157E91B6793FB",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "60 FPS",
+            "description": "Force 60 FPS.",
+            "memory": [
+              {
+                "offset": "128DD",
+                "absolute": false,
+                "on": "E92601000090",
+                "off": "0F84CE010000",
+                "expected": "0F84CE010000"
+              },
+              {
+                "offset": "126C8",
+                "absolute": false,
+                "on": "90909090",
+                "off": "440F45F8",
+                "expected": "440F45F8"
+              }
+            ]
+          },
+          {
+            "name": "FrameGen (30 to 60)",
+            "description": "Frame generation. Try without 60 FPS.",
+            "memory": [
+              {
+                "offset": "7D1C5",
+                "absolute": false,
+                "on": "B10190",
+                "off": "0F95C1",
+                "expected": "0F95C1"
+              },
+              {
+                "offset": "7D1FF",
+                "absolute": false,
+                "on": "909090909090",
+                "off": "0F84D1000000",
+                "expected": "0F84D1000000"
+              },
+              {
+                "offset": "7D217",
+                "absolute": false,
+                "on": "909090909090",
+                "off": "0F84B9000000",
+                "expected": "0F84B9000000"
+              },
+              {
+                "offset": "7D22C",
+                "absolute": false,
+                "on": "909090909090",
+                "off": "0F85A4000000",
+                "expected": "0F85A4000000"
+              },
+              {
+                "offset": "7D326",
+                "absolute": false,
+                "on": "9090",
+                "off": "7415",
+                "expected": "7415"
+              },
+              {
+                "offset": "7D361",
+                "absolute": false,
+                "on": "EB4D",
+                "off": "744D",
+                "expected": "744D"
+              }
+            ]
           }
         ],
         "credits": [
