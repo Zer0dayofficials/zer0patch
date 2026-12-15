@@ -223,3 +223,32 @@ footer .nav-link:hover{color:var(--gold)}
  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
  .deck{--rx:0deg!important;--ry:0deg!important}
 }
+
+.theme-toggle{display:grid;place-items:center;flex:none;width:44px;height:44px;border:var(--stroke);border-radius:50%;background:#fafbff;box-shadow:0 3px var(--ink);transition:transform .28s var(--spring),background-color .2s,box-shadow .2s}
+.theme-toggle:hover{transform:translateY(-2px);background:var(--gold);box-shadow:0 5px var(--ink)}
+.theme-toggle:active{transform:translateY(2px);box-shadow:0 1px var(--ink)}
+.theme-toggle .ic-sun,[data-theme=dark] .theme-toggle .ic-moon{display:none}
+[data-theme=dark] .theme-toggle .ic-sun{display:block}
+@media(max-width:760px){.top nav{gap:9px}.theme-toggle{width:44px;height:44px;font-size:15px}}
+@media(max-width:370px){.top nav{gap:6px}}
+
+:root[data-theme=dark]{color-scheme:dark;--night-bg:#0c1123;--night-nav:#121b34;--night-card:#192440;--night-text:#eef3ff;--night-border:#344567;--sub:#b5c2dd;--line:#354667;--sky:#91acff}
+[data-theme=dark] body{background:var(--night-bg);color:var(--night-text)}
+[data-theme=dark] .top{background:var(--night-nav);border-color:var(--night-border)}
+[data-theme=dark] .hero{background:linear-gradient(112deg,#111752 0%,#1d2887 53%,#263d9e 100%);border-color:var(--night-border)}
+[data-theme=dark] .hero::before{opacity:.72}
+[data-theme=dark] :is(.feature-link,.card,.search,.clear,.options li,.source,.skip:focus,.theme-toggle){background:var(--night-card);color:var(--night-text)}
+[data-theme=dark] :is(.feature-link,.card,.search,.theme-toggle,.gamehero){border-color:var(--night-border);box-shadow:0 4px #070d1d}
+[data-theme=dark] .card:hover{box-shadow:0 7px #070d1d,0 13px var(--game)}
+[data-theme=dark] .fan .art{border-color:var(--night-border)}
+[data-theme=dark] .card-cover{border-color:var(--night-border)}
+[data-theme=dark] .feature-link #feature-id{color:var(--sub)}
+[data-theme=dark] #query::placeholder{color:var(--sub)}
+[data-theme=dark] kbd{background:#304368;color:var(--night-text)}
+[data-theme=dark] .filters button{background:var(--night-card);color:var(--night-text);border-color:var(--night-border)}
+[data-theme=dark] .filters button[aria-pressed=true],[data-theme=dark] .theme-toggle:hover{background:var(--gold);color:var(--ink)}
+[data-theme=dark] .gamehero{background:linear-gradient(110deg,color-mix(in srgb,var(--game) 23%,var(--night-card)),var(--night-card) 55%)}
+[data-theme=dark] :is(.gamehead,.options) .eyebrow{color:var(--sky)}
+[data-theme=dark] .ordinal{background:#263a68;color:#cbd8ff}
+[data-theme=dark] footer{background:#070d1e;border-top:1px solid var(--night-border)}
+[data-theme=dark] :focus-visible,[data-theme=dark] .search:focus-within{outline-color:#a6bcff}

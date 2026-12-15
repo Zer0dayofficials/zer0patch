@@ -40,6 +40,8 @@ def mod_detail(m):
 
 def icon(name):
     paths={
+        'moon':'M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z',
+        'sun':'M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42M6.35 17.65l-1.42 1.42M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0Z',
         'right':'M4 12h16m-7-7 7 7-7 7',
         'down':'M12 4v16m-7-7 7 7 7-7',
         'next':'m9 5 7 7-7 7',
@@ -59,12 +61,12 @@ def shell(site, title, prefix, body, js=False, desc='Version-matched PS5 cheats 
     k=link(site.get('kofi'),icon('cup')+'<span><span class="wide">Support on </span>Ko-fi</span>','btn btn-compact')
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="{e(desc)}"><meta name="color-scheme" content="light"><meta name="theme-color" content="#ffffff"><meta name="referrer" content="no-referrer">
-<title>{e(title)} · {name}</title><link rel="icon" type="image/svg+xml" href="{prefix}assets/icon.svg?v=5"><link rel="stylesheet" href="{prefix}assets/site.css?v=5">{f'<script src="{prefix}assets/site.js?v=5" defer></script>' if js else ''}</head>
+<meta name="description" content="{e(desc)}"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff"><meta name="referrer" content="no-referrer">
+<title>{e(title)} · {name}</title><link rel="icon" type="image/svg+xml" href="{prefix}assets/icon.svg?v=5"><script src="{prefix}assets/theme.js?v=6"></script><link rel="stylesheet" href="{prefix}assets/site.css?v=6">{f'<script src="{prefix}assets/site.js?v=5" defer></script>' if js else ''}</head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap top-inner">
 <a class="brand" href="{prefix}index.html" aria-label="{name} home"><img src="{prefix}assets/icon.svg?v=5" width="38" height="38" alt=""><span>{name}</span></a>
-<nav aria-label="Main navigation"><a class="nav-link nav-library" href="{prefix}index.html#catalogo">{icon("library")} Library</a>{x}{k}</nav>
+<nav aria-label="Main navigation"><a class="nav-link nav-library" href="{prefix}index.html#catalogo">{icon("library")} Library</a><button type="button" class="theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode" hidden>{icon("moon")}{icon("sun")}</button>{x}{k}</nav>
 </div></header>
 <main id="main" class="{"home" if js else "wrap detail"}">{body}</main>
 <footer><div class="wrap footer"><div><strong>{name.upper()}</strong><p>Independent community archive. Offline patches only; no games, PKGs or executables.</p></div><div class="footer-actions">{x}{k}</div></div></footer></body></html>'''
