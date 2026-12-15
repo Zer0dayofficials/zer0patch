@@ -99,7 +99,7 @@ def home(site, games):
 <div class="hero-copy">
 <div class="eyebrow">{icon('pad')} For offline play <span>/</span> by zer0day</div>
 <h1 id="headline">PS5 cheats<br><em>&amp; patches.</em></h1>
-<p>Browse {sum(len(mods(a)) for a in games)} options across {len(games)} games. Find the right file for your game version.</p>
+<p>Find the right file for your game version.</p>
 <a class="btn explore" href="#catalogo">Explore library {icon('down')}</a>
 </div>
 <div class="showcase">
