@@ -38,27 +38,42 @@ def mod_detail(m):
     memo=m.get('description') or m.get('hint') or ''
     return {'patch 60 fps':'Targets 60 FPS in Fidelity mode.','Max/infinite/resouce.':'Maxes or preserves supported resources when buying, using or spending them.'}.get(memo,memo)
 
+def icon(name):
+    paths={
+        'right':'M4 12h16m-7-7 7 7-7 7',
+        'down':'M12 4v16m-7-7 7 7 7-7',
+        'next':'m9 5 7 7-7 7',
+        'back':'m15 5-7 7 7 7',
+        'download':'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',
+        'search':'M18 10a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0Zm-2 5 5 6',
+        'cup':'M3 6h14v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zM17 7h1a3.5 3.5 0 0 1 0 7h-1',
+        'library':'M3 3h6v7H3zM15 3h6v7h-6zM3 15h6v6H3zM15 15h6v6h-6z',
+        'x':'M3 3h5.5L21 21h-5.5zM3 21l7.6-8.7M13.6 9.8 20 3',
+        'pad':'M6 5h12q3 0 4 8t-5 3H7q-6 5-5-3t4-8zm1 4v4m-2-2h4m6 1h.1m2.9-2.5h.1'
+    }
+    return f'<svg class="ic ic-{name}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="{1.9 if name=="x" else 2.4}" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="{paths[name]}"/></svg>'
+
 def shell(site, title, prefix, body, js=False, desc='Version-matched PS5 cheats and patches for offline play.'):
     name=e(site.get('name','Zer0patch'))
-    x=link(site.get('x'),'X <span aria-hidden="true">↗︎</span>','nav-link')
-    k=link(site.get('kofi'),'Support <span class="wide">on Ko-fi</span> <span aria-hidden="true">↗︎</span>','btn btn-compact')
+    x=link(site.get('x'),icon('x')+'<span class="sr">Follow zer0day on X</span>','nav-link xlink')
+    k=link(site.get('kofi'),icon('cup')+'<span><span class="wide">Support on </span>Ko-fi</span>','btn btn-compact')
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="{e(desc)}"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#10120f"><meta name="referrer" content="no-referrer">
-<title>{e(title)} · {name}</title><link rel="icon" type="image/svg+xml" href="{prefix}assets/icon.svg?v=4"><link rel="stylesheet" href="{prefix}assets/site.css?v=4">{f'<script src="{prefix}assets/site.js?v=4" defer></script>' if js else ''}</head>
+<meta name="description" content="{e(desc)}"><meta name="color-scheme" content="light"><meta name="theme-color" content="#ffffff"><meta name="referrer" content="no-referrer">
+<title>{e(title)} · {name}</title><link rel="icon" type="image/svg+xml" href="{prefix}assets/icon.svg?v=5"><link rel="stylesheet" href="{prefix}assets/site.css?v=5">{f'<script src="{prefix}assets/site.js?v=5" defer></script>' if js else ''}</head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap top-inner">
-<a class="brand" href="{prefix}index.html" aria-label="{name} home"><img src="{prefix}assets/icon.svg?v=4" width="38" height="38" alt=""><span>{name.upper()}<small>PS5 PATCH ARCHIVE</small></span></a>
-<nav aria-label="Main navigation"><a class="nav-link nav-library" href="{prefix}index.html#catalogo">Library</a>{x}{k}</nav>
+<a class="brand" href="{prefix}index.html" aria-label="{name} home"><img src="{prefix}assets/icon.svg?v=5" width="38" height="38" alt=""><span>{name}</span></a>
+<nav aria-label="Main navigation"><a class="nav-link nav-library" href="{prefix}index.html#catalogo">{icon("library")} Library</a>{x}{k}</nav>
 </div></header>
-<main id="main" class="wrap">{body}</main>
+<main id="main" class="{"home" if js else "wrap detail"}">{body}</main>
 <footer><div class="wrap footer"><div><strong>{name.upper()}</strong><p>Independent community archive. Offline patches only; no games, PKGs or executables.</p></div><div class="footer-actions">{x}{k}</div></div></footer></body></html>'''
 
 def card(g,i):
     slug=e(g['slug']); title=e(g['title']); typ='multi' if len(mods(g))>1 else 'single'
     return f'''<li class="game" data-kind="{typ}" data-search="{e(' '.join([g['title'],g['id'],g['version'],g['platform'],*[mod_label(m) for m in mods(g)],*[m['name'] for m in mods(g)]]))}">
 <a href="./giochi/{slug}/index.html" class="card" style="--game:{shade(g)}" aria-label="{title}, open game page">
-<div class="card-cover">{art(g)}<div class="card-index">/ {i+1:02}</div><span class="cover-pill">{'PATCH PACK' if typ=='multi' else 'SINGLE PATCH'}</span><span class="go" aria-hidden="true">›</span></div>
+<div class="card-cover">{art(g)}<span class="cover-pill">{'PATCH PACK' if typ=='multi' else 'SINGLE PATCH'}</span><span class="go" aria-hidden="true">{icon("right")}</span></div>
 <div class="card-content"><div class="meta"><span>{e(g['platform']).replace(' · Port',' · PORT')}</span><span>V{e(g['version'])}</span></div>
 <h3>{title}</h3><p>{e(summary(g))}</p><div class="card-foot"><code>{e(g['id'])}</code><span>{len(mods(g))} {'option' if len(mods(g))==1 else 'options'}</span></div>
 </div></a></li>'''
@@ -68,28 +83,40 @@ def spotlight(games):
     labels=[]
     for i,g in enumerate(games):
         url='./'+g["_cover_file"] if g.get("_cover_file") else cover(g.get("cover"))
-        labels.append(f'''<button type="button" class="slot" data-feature-title="{e(g['title'])}" data-feature-id="{e(g['id'])}" data-feature-image="{e(url)}" data-feature-slug="{e(g['slug'])}" data-feature-accent="{shade(g)}" aria-pressed="{'true' if i==0 else 'false'}"><span class="slot-index">{i+1:02}</span><span class="slot-name">{e(g['title'])}</span><span class="slot-arrow" aria-hidden="true">›</span></button>''')
+        labels.append(f'''<button type="button" class="slot" data-feature-title="{e(g['title'])}" data-feature-id="{e(g['id'])}" data-feature-image="{e(url)}" data-feature-slug="{e(g['slug'])}" data-feature-accent="{shade(g)}" aria-pressed="{'true' if i==0 else 'false'}">{image(g,"./")}<span class="sr">{e(g["title"])}</span></button>''')
     return f'''<div class="carousel-bar" hidden>
       <div class="spotlight" aria-label="Featured game selector" hidden>{"".join(labels)}</div>
       <div class="carousel-controls" aria-label="Featured carousel controls">
-        <button type="button" class="arrow" data-step="-1" aria-label="Previous featured game">‹</button>
+        <button type="button" class="arrow" data-step="-1" aria-label="Previous featured game">{icon("back")}</button>
         <span class="carousel-count" aria-live="polite"><b id="slide-current">01</b><span aria-hidden="true"> / </span>{count:02}</span>
-        <button type="button" class="arrow" data-step="1" aria-label="Next featured game">›</button>
+        <button type="button" class="arrow" data-step="1" aria-label="Next featured game">{icon("next")}</button>
       </div></div>''' if count>1 else ''
 
 def home(site, games):
     g=games[0]; title=e(g['title']); slug=e(g['slug'])
     return shell(site,'PS5 Cheat & Patch Library','./',f'''<section class="hero" id="featured" aria-labelledby="headline" style="--game:{shade(g)}">
-<div class="hero-art">{art(g,eager=True)}</div><div class="hero-hatch" aria-hidden="true"></div>
-<div class="herotop"><span class="tag"><i></i>OFFLINE PS5 PATCHES</span><span class="edition">FEATURED GAMES</span></div>
-<div class="hero-copy"><h1 id="headline">Play it<br><em>your way.</em></h1>
-<p>Find cheats and performance patches for your exact PS5 build.</p><div class="hero-actions"><a class="btn" href="#catalogo">Explore library <span aria-hidden="true">↓</span></a></div></div>
-<a class="feature-link" href="./giochi/{slug}/index.html"><span class="eyebrow">FEATURED PATCH</span><strong id="feature-title">{title}</strong><span class="feature-bottom"><code id="feature-id">{e(g['id'])}</code><span class="feature-open">Open game <b aria-hidden="true">↗︎</b></span></span></a>
-</section>
+<div class="wrap stage">
+<div class="hero-copy">
+<div class="eyebrow">{icon('pad')} For offline play <span>/</span> by zer0day</div>
+<h1 id="headline">PS5 cheats<br><em>&amp; patches.</em></h1>
+<p>Browse {sum(len(mods(a)) for a in games)} options across {len(games)} games. Find the right file for your game version.</p>
+<a class="btn explore" href="#catalogo">Explore library {icon('down')}</a>
+</div>
+<div class="showcase">
+<div class="deck">
+<div class="fan" aria-hidden="true">
+{''.join(art(a) for a in games[1:3])}
+</div>
+<svg aria-hidden="true" class="starburst" viewBox="0 0 100 100" stroke="currentColor" stroke-width="4" stroke-linejoin="round"><path fill="#ffe14f" d="M45 4l13 31 34-5-24 25 14 31-33-14-24 23 3-34L2 43l33-5z"/><path fill="white" stroke="none" d="M46 21l2 21-20 4 14-7z"/></svg>
+<svg aria-hidden="true" class="speed" viewBox="0 0 82 80" stroke="currentColor" stroke-width="4" stroke-linejoin="round"><path fill="#fff" d="M4 46 20 4l12 5-18 40zm24 6L65 18l8 13-40 28zm12 13 36-9 2 14-37 4z"/></svg>
+<a class="feature-link" href="./giochi/{slug}/index.html">
+<div class="hero-art">{art(g,eager=True)}</div>
+<div class="feature-bottom"><div><code id="feature-id">{e(g['id'])}</code><strong id="feature-title">{title}</strong></div><span class="go">{icon('right')}</span></div>
+</a></div>
 {spotlight(games[:4])}
-<div class="stats"><span><strong>{len(games):02}</strong> GAMES INDEXED</span><span><strong>{sum(len(mods(a)) for a in games):02}</strong> PATCH OPTIONS</span><span><strong>PS5</strong> OFFLINE ONLY</span></div>
-<section class="catalog" id="catalogo"><div class="section-top"><div><div class="eyebrow">BROWSE THE CATALOG</div><h2>Explore the patch library<span>.</span></h2></div>
-<div class="search-wrap"><label class="search" for="query"><span aria-hidden="true">⌕</span><span class="sr">Search the catalog</span><input id="query" type="search" placeholder="Search title, PPSA or cheat…" autocomplete="off"><kbd aria-hidden="true">/</kbd></label><button class="clear" id="clear" type="button" aria-label="Clear search" hidden>×</button></div></div>
+</div></div></section>
+<section class="wrap catalog" id="catalogo"><div class="section-top"><h2>{icon("library")} Patch library</h2>
+<div class="search-wrap"><label class="search" for="query">{icon("search")}<span class="sr">Search the catalog</span><input id="query" type="search" placeholder="Search title, PPSA or cheat…" autocomplete="off"><kbd aria-hidden="true">/</kbd></label><button class="clear" id="clear" type="button" aria-label="Clear search" hidden>×</button></div></div>
 <div class="filters" aria-label="Filter games"><button type="button" aria-pressed="true" data-filter="all">All games</button><button type="button" aria-pressed="false" data-filter="multi">Patch packs</button><button type="button" aria-pressed="false" data-filter="single">Single patches</button><span id="results" role="status">{len(games)} games</span></div>
 <ul class="grid">{''.join(card(g,i) for i,g in enumerate(games))}</ul><div class="empty" id="empty" hidden><strong>No games found.</strong><p>Try a different title, title ID or cheat name.</p><button class="btn btn-compact" id="reset" type="button">Reset filters</button></div></section>''',True)
 
@@ -101,11 +128,11 @@ def game_page(site,g):
         options.append(f'<li><span class="ordinal">{i:02}</span><div><h3>{e(mod_label(m))}</h3>{f"<p>{e(memo)}</p>" if memo else ""}</div></li>')
     credits=g['patch'].get('credits') or []
     if not isinstance(credits,list): credits=[credits]
-    src=link(g.get('source'),'Artwork source ↗︎','source')
+    src=link(g.get('source'),'Artwork source ↗','source')
     return shell(site,g['title'],'../../',f'''<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#catalogo">← Library</a><span aria-hidden="true">/</span><code>{game_id}</code></nav>
 <section class="gamehero" style="--game:{shade(g)}"><div class="detail-cover">{art(g,"../../",eager=True)}{src}</div><div class="gamehead"><div class="eyebrow">PATCH FILE / {e(g['platform']).upper()}</div>
 <h1>{title}</h1><p>{e(summary(g))}</p><dl class="spec"><div><dt>Title ID</dt><dd><code>{game_id}</code></dd></div><div><dt>Game version</dt><dd>{ver}</dd></div><div><dt>Patch options</dt><dd>{len(mods(g))}</dd></div></dl>
-<a class="btn download" download="{file}" href="./{file}">Download JSON <span aria-hidden="true">↓</span></a></div></section>
+<a class="btn download" download="{file}" href="./{file}">{icon("download")} Download JSON</a></div></section>
 <div class="notice"><strong>Match your build.</strong> Check the title ID and version before using the file. Offline play only, on a game you own. Results may vary by setup.</div>
 <section class="options"><div class="eyebrow">WHAT’S INSIDE</div><h2>Included patches<span>.</span></h2><ol>{''.join(options)}</ol><p class="credit">Credits: {e(' · '.join(map(str,credits)) or 'zer0day')}</p></section>''',desc=summary(g))
 

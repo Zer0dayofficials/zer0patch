@@ -71,6 +71,15 @@ if(spotlight){
     document.querySelector('#feature-title').textContent=featureTitle;
     document.querySelector('#feature-id').textContent=featureId;
     open.href='./giochi/'+encodeURIComponent(featureSlug)+'/index.html';
+    const fan=hero.querySelector('.fan');
+    fan.replaceChildren(...[1,2].slice(0,slots.length-1).map(offset=>{
+      const tile=slots[(index+offset)%slots.length];
+      const holder=document.createElement('div');
+      holder.className='art';holder.style.setProperty('--game',tile.dataset.featureAccent);
+      const thumb=tile.querySelector('img');
+      if(thumb)holder.append(thumb.cloneNode());
+      return holder;
+    }));
     open.classList.remove('updated');
     void open.offsetWidth;
     open.classList.add('updated');
@@ -89,9 +98,13 @@ if(spotlight){
   }
   const step=(by)=>select((active+by+slots.length)%slots.length);
   for(const arrow of carousel.querySelectorAll('[data-step]')) arrow.addEventListener('click',()=>step(Number(arrow.dataset.step)));
-  let start=null;
+  let start=null,suppressClick=false;
+  open.addEventListener('click',event=>{
+    if(suppressClick&&event.detail!==0)event.preventDefault();
+  });
+  open.addEventListener('pointerdown',()=>{suppressClick=false;});
   hero.addEventListener('pointerdown',event=>{
-    if(event.pointerType!=='touch'||event.target.closest('a,button'))return;
+    if(event.pointerType!=='touch'||event.target.closest('button,.explore'))return;
     start={id:event.pointerId,x:event.clientX,y:event.clientY};
   });
   hero.addEventListener('pointercancel',()=>{start=null;});
@@ -99,7 +112,7 @@ if(spotlight){
     if(!start||start.id!==event.pointerId)return;
     const dx=event.clientX-start.x,dy=event.clientY-start.y;
     start=null;
-    if(Math.abs(dx)>=42&&Math.abs(dx)>Math.abs(dy)*1.5)step(dx<0?1:-1);
+    if(Math.abs(dx)>=42&&Math.abs(dx)>Math.abs(dy)*1.5){suppressClick=true;step(dx<0?1:-1);}
   });
   slots.forEach((s,i)=>s.addEventListener('click',()=>select(i)));
   spotlight.addEventListener('keydown',event=>{
@@ -109,5 +122,27 @@ if(spotlight){
     const step=['ArrowLeft','ArrowUp'].includes(event.key)?-1:1;
     const index=event.key==='Home'?0:event.key==='End'?slots.length-1:(active+step+slots.length)%slots.length;
     slots[index].focus();select(index);
+  });
+}
+
+
+const motion=matchMedia('(prefers-reduced-motion: no-preference)');
+const deck=document.querySelector('.deck');
+if(deck){
+  deck.addEventListener('pointermove',event=>{
+    if(event.pointerType!=='mouse'||!motion.matches)return;
+    const rect=deck.getBoundingClientRect();
+    deck.style.setProperty('--rx',((.5-(event.clientY-rect.top)/rect.height)*12)+'deg');
+    deck.style.setProperty('--ry',(((event.clientX-rect.left)/rect.width-.5)*16)+'deg');
+  });
+  deck.addEventListener('pointerleave',()=>{
+    deck.style.removeProperty('--rx');deck.style.removeProperty('--ry');
+  });
+}
+for(const control of document.querySelectorAll('.btn,.arrow,.filters button,.slot')){
+  control.addEventListener('click',()=>{
+    if(!motion.matches||!control.animate)return;
+    control.animate([{scale:'0.91'},{scale:'1.055',offset:0.58},{scale:'1'}],
+      {duration:280,easing:'ease-out'});
   });
 }
