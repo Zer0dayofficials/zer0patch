@@ -49,3 +49,48 @@ document.addEventListener('keydown',event=>{
     event.preventDefault();q.value='';update();
   }
 });
+
+const spotlight=document.querySelector('.spotlight');
+if(spotlight){
+  spotlight.hidden=false;
+  const slots=[...spotlight.querySelectorAll('.slot')];
+  const hero=document.querySelector('.hero');
+  const art=document.querySelector('.hero-art .art');
+  const open=document.querySelector('.feature-link');
+  let active=0,revision=0;
+  function select(index){
+    if(index===active) return;
+    active=index;
+    const slot=slots[index], current=++revision;
+    const {featureTitle,featureId,featureImage,featureSlug,featureAccent}=slot.dataset;
+    hero.style.setProperty('--game',featureAccent);
+    art.style.setProperty('--game',featureAccent);
+    document.querySelector('#feature-title').textContent=featureTitle;
+    document.querySelector('#feature-id').textContent=featureId;
+    open.href='./giochi/'+encodeURIComponent(featureSlug)+'/index.html';
+    open.classList.remove('updated');
+    void open.offsetWidth;
+    open.classList.add('updated');
+    for(const s of slots)s.setAttribute('aria-pressed',String(s===slot));
+    const previous=art.querySelector('img');
+    if(!featureImage){if(previous)previous.remove();return;}
+    const img=new Image();
+    img.alt='';img.decoding='async';img.referrerPolicy='no-referrer';img.className='feature-in';
+    img.addEventListener('load',()=>{
+      if(current!==revision)return;
+      if(previous&&previous.parentNode===art)previous.remove();
+      art.append(img);
+    },{once:true});
+    img.addEventListener('error',()=>{if(current===revision&&previous)previous.remove();},{once:true});
+    img.src=featureImage;
+  }
+  slots.forEach((s,i)=>s.addEventListener('click',()=>select(i)));
+  spotlight.addEventListener('keydown',event=>{
+    if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(event.key))return;
+    if(!slots.includes(event.target))return;
+    event.preventDefault();
+    const step=['ArrowLeft','ArrowUp'].includes(event.key)?-1:1;
+    const index=event.key==='Home'?0:event.key==='End'?slots.length-1:(active+step+slots.length)%slots.length;
+    slots[index].focus();select(index);
+  });
+}
