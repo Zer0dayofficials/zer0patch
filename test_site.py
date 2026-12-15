@@ -8,7 +8,7 @@ class Doc(HTMLParser):
     def handle_starttag(self,tag,attrs):
         for k,v in attrs:
             if k in ('href','src') and v and not urlsplit(v).scheme and not v.startswith('#'):
-                self.local.append(v.split('#')[0])
+                self.local.append(urlsplit(v).path)
 def run(r,ok=True):
     done=subprocess.run([sys.executable,str(r/'build.py')],capture_output=True,text=True)
     assert (done.returncode==0)==ok,(done.stdout,done.stderr)
@@ -18,7 +18,9 @@ def inspect(d,c):
     assert not list(d.rglob('pannello.html'))
     assert not (d/'src').exists()
     for f in d.rglob('*.html'):
-        parser=Doc(); parser.feed(f.read_text(encoding='utf-8'))
+        page=f.read_text(encoding='utf-8')
+        assert '<html lang="en">' in page
+        parser=Doc(); parser.feed(page)
         assert len(parser.local)>1
         assert all((f.parent/k).exists() for k in parser.local), (f,parser.local)
     for g in c['games']:
