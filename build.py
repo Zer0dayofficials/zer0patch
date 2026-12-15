@@ -123,7 +123,9 @@ def home(site, games):
 <ul class="grid">{''.join(card(g,i) for i,g in enumerate(games))}</ul><div class="empty" id="empty" hidden><strong>No games found.</strong><p>Try a different title, title ID or cheat name.</p><button class="btn btn-compact" id="reset" type="button">Reset filters</button></div></section>''',True)
 
 def game_page(site,g):
-    title=e(g['title']); game_id=e(g['id']); ver=e(g['version']); file=f'{game_id}_{ver}.json'
+    title=e(g['title']); game_id=e(g['id']); ver=e(g['version'])
+    fmt='SHN' if g.get('shn') else 'JSON'
+    file=f'{game_id}_{ver}.{fmt.lower()}'
     options=[]
     for i,m in enumerate(mods(g),1):
         memo=mod_detail(m)
@@ -134,7 +136,7 @@ def game_page(site,g):
     return shell(site,g['title'],'../../',f'''<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#catalogo">← Library</a><span aria-hidden="true">/</span><code>{game_id}</code></nav>
 <section class="gamehero" style="--game:{shade(g)}"><div class="detail-cover">{art(g,"../../",eager=True)}{src}</div><div class="gamehead"><div class="eyebrow">PATCH FILE / {e(g['platform']).upper()}</div>
 <h1>{title}</h1><p>{e(summary(g))}</p><dl class="spec"><div><dt>Title ID</dt><dd><code>{game_id}</code></dd></div><div><dt>Game version</dt><dd>{ver}</dd></div><div><dt>Patch options</dt><dd>{len(mods(g))}</dd></div></dl>
-<a class="btn download" download="{file}" href="./{file}">{icon("download")} Download JSON</a></div></section>
+<a class="btn download" download="{file}" href="./{file}">{icon("download")} Download {fmt}</a></div></section>
 <div class="notice"><strong>Match your build.</strong> Check the title ID and version before using the file. Offline play only, on a game you own. Results may vary by setup.</div>
 <section class="options"><div class="eyebrow">WHAT’S INSIDE</div><h2>Included patches<span>.</span></h2><ol>{''.join(options)}</ol><p class="credit">Credits: {e(' · '.join(map(str,credits)) or 'zer0day')}</p></section>''',desc=summary(g))
 
@@ -165,7 +167,11 @@ def main():
     for g in games:
         d=tmp/'giochi'/g['slug']; d.mkdir(parents=True)
         (d/'index.html').write_text(game_page(site,g),encoding='utf-8')
-        (d/f'{g["id"]}_{g["version"]}.json').write_text(json.dumps(g['patch'],ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        stem=f'{g["id"]}_{g["version"]}'
+        if g.get('shn'):
+            (d/f'{stem}.shn').write_bytes(g['shn'].encode('utf-8'))
+        else:
+            (d/f'{stem}.json').write_text(json.dumps(g['patch'],ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     if target.exists(): shutil.rmtree(target)
     os.replace(tmp,target)
     print(f'Build complete: {len(games)} pages, {sum(len(mods(g)) for g in games)} patch options.')
