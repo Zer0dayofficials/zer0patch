@@ -6,6 +6,630 @@
   },
   "games": [
     {
+      "slug": "donkey-kong-bananza",
+      "title": "Donkey Kong Bananza",
+      "id": "PPSA99200",
+      "version": "01.000.000",
+      "platform": "PS5 · Port",
+      "cover": "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_1.5/Marketing/dkb-nksdhujsd/01-home/header/keyart-header-small",
+      "source": "https://www.nintendo.com/us/gaming-systems/switch-2/featured-games/donkey-kong-bananza/",
+      "accent": "#f5ae31",
+      "summary": "Offline patches for this PS5 port build, including Bananza transformations, health, resources, and skill options. Back up your save before changing progression.",
+      "patch": {
+        "name": "Donkey Kong Bananza",
+        "id": "PPSA99200",
+        "version": "01.000.000",
+        "process": "eboot.bin",
+        "mods": [
+          {
+            "name": "Infinite Bananza",
+            "description": "Infinite Bananza transformation.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "D72610",
+                "absolute": false,
+                "on": "E9F371D60A",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "BAD9808",
+                "absolute": false,
+                "on": "488B074885C00F841E000000807818000F8414000000C7809800000000004042C7809400000000004042554889E54157E94E8AB8FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "B66228B",
+                "absolute": false,
+                "on": "E9860371F5",
+                "off": "CCCCCCCCCC",
+                "expected": "CCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Infinite Hearts",
+            "description": "Hearts always full.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "D62F50",
+                "absolute": false,
+                "on": "E97F1AD70A",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "BAD49D4",
+                "absolute": false,
+                "on": "488B074885C00F8407000000C7404C00000000554889E54157E964E528F5",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Full Adrenaline",
+            "description": "Adrenaline gauge always full.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "DB1AB0",
+                "absolute": false,
+                "on": "E9A300D20A",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "BAD1B58",
+                "absolute": false,
+                "on": "C7870002000000004042C7870402000000000000C3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Max Gold",
+            "description": "Gold always max.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B75D80",
+                "absolute": false,
+                "on": "E9D415F603",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "BAD7359",
+                "absolute": false,
+                "on": "488B074885C00F84C398B3FF48B9000000007E842E41488988D0000000E9A698B3FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "B610C21",
+                "absolute": false,
+                "on": "488988D8000000554889E54156E9535156FC",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Max Bananamond Chips",
+            "description": "Chips max on pickup.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B7C0D0",
+                "absolute": false,
+                "on": "E90C52A903",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "B6112E1",
+                "absolute": false,
+                "on": "837F08000F8C0E0000000F840800000048C747080F270000E9A6150000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "B6128A4",
+                "absolute": false,
+                "on": "554889E54157E9279856FC",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Infinite Bottles",
+            "description": "Bottles never decrease.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B79380",
+                "absolute": false,
+                "on": "E93F9FA903",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "B6132C4",
+                "absolute": false,
+                "on": "837F08000F8C05000000E90800000048C7470800000000E9E6EA0000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "B621DC6",
+                "absolute": false,
+                "on": "554889E54157E9B57555FC",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "7B7A760",
+                "absolute": false,
+                "on": "E94661AE03",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "B6608AB",
+                "absolute": false,
+                "on": "837F08000F8C05000000E9DA54FBFFE9CD54FBFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "B615D8C",
+                "absolute": false,
+                "on": "48C7470800000000554889E54157E94D980000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "B61F5EC",
+                "absolute": false,
+                "on": "E975B155FC",
+                "off": "CCCCCCCCCC",
+                "expected": "CCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Invincibility",
+            "description": "No damage taken.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "77BF960",
+                "absolute": false,
+                "on": "E92825E503",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "B611E8D",
+                "absolute": false,
+                "on": "C3",
+                "off": "CC",
+                "expected": "CC"
+              }
+            ]
+          },
+          {
+            "name": "Max Bananas",
+            "description": "Bananas max on pickup.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B56BE0",
+                "absolute": false,
+                "on": "E9AB559DF9",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "152C190",
+                "absolute": false,
+                "on": "837F08007F05E9552A2000E9D0814300",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1964370",
+                "absolute": false,
+                "on": "48C74708E8030000E973A8DCFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "172EBF0",
+                "absolute": false,
+                "on": "554889E54157E9EB7F4206",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Max Fossils",
+            "description": "Fossils always 999.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "1EDDD40",
+                "absolute": false,
+                "on": "E97B67A8FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "19644C0",
+                "absolute": false,
+                "on": "48C707E7030000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1EDE320",
+                "absolute": false,
+                "on": "E98B50AAFF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "19833B0",
+                "absolute": false,
+                "on": "48C707E7030000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "All Skills Unlocked",
+            "description": "All skills purchasable in menu.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "6E560A0",
+                "absolute": false,
+                "on": "E99B76F1FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6D6D740",
+                "absolute": false,
+                "on": "31C0488907C3",
+                "off": "CCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Max Skill Points",
+            "description": "Skill points always 999.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B75280",
+                "absolute": false,
+                "on": "E91B851FFF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6D6D7A0",
+                "absolute": false,
+                "on": "48C707E7030000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Free Skill Costs",
+            "description": "Skills cost zero.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "6E55E80",
+                "absolute": false,
+                "on": "E9ABD9F1FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6D73830",
+                "absolute": false,
+                "on": "31C0488907C3",
+                "off": "CCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Free Shops",
+            "description": "Shops are free.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "6E4C9B0",
+                "absolute": false,
+                "on": "E92B72F2FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6D73BE0",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E4CC20",
+                "absolute": false,
+                "on": "E91B70F2FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6D73C40",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E47A80",
+                "absolute": false,
+                "on": "E97BE2F2FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6D75D00",
+                "absolute": false,
+                "on": "C3",
+                "off": "CC",
+                "expected": "CC"
+              },
+              {
+                "offset": "6E47E10",
+                "absolute": false,
+                "on": "E96B3AF3FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6D7B880",
+                "absolute": false,
+                "on": "C3",
+                "off": "CC",
+                "expected": "CC"
+              }
+            ]
+          },
+          {
+            "name": "Outfits Lv3",
+            "description": "Outfits at level 3.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "1F9FBB0",
+                "absolute": false,
+                "on": "E92BBDDD04",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6D7B8E0",
+                "absolute": false,
+                "on": "48C70703000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1FD2650",
+                "absolute": false,
+                "on": "E9EB92DA04",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6D7B940",
+                "absolute": false,
+                "on": "48C70703000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1FD3510",
+                "absolute": false,
+                "on": "E9EB8ADB04",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6D8C000",
+                "absolute": false,
+                "on": "48C70703000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "7B69D40",
+                "absolute": false,
+                "on": "E90B2422FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6D8C150",
+                "absolute": false,
+                "on": "48C70703000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "7B6BA80",
+                "absolute": false,
+                "on": "E91B7022FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6D92AA0",
+                "absolute": false,
+                "on": "48C70703000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Infinite Balloons",
+            "description": "Balloons always 99.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "1EDE930",
+                "absolute": false,
+                "on": "E9DB50EC04",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6DA3A10",
+                "absolute": false,
+                "on": "48C70763000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Assist Mode Always On",
+            "description": "Assist mode always on.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "FC79A0",
+                "absolute": false,
+                "on": "E98A68650A",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "B61E22F",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "FOV 140%",
+            "description": "Wider field of view.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "B45472E",
+                "absolute": false,
+                "on": "B88C00000090",
+                "off": "67E8BCA7F5FF",
+                "expected": "67E8BCA7F5FF"
+              }
+            ]
+          },
+          {
+            "name": "FPS Overlay",
+            "description": "FPS overlay always on.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "B5CA151",
+                "absolute": false,
+                "on": "41BE01000000E9850000009090909090",
+                "off": "448B3500C8D3054585F60F85D4000000",
+                "expected": "448B3500C8D3054585F60F85D4000000"
+              },
+              {
+                "offset": "B5CA166",
+                "absolute": false,
+                "on": "41BE01000000E9700000009090",
+                "off": "67E81446DEFF488D3D932C6D01",
+                "expected": "67E81446DEFF488D3D932C6D01"
+              }
+            ]
+          },
+          {
+            "name": "Coop Pauline Forced",
+            "description": "Co-op Pauline forced on.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "B3DC2C7",
+                "absolute": false,
+                "on": "B80100000090",
+                "off": "67E8B32CFDFF",
+                "expected": "67E8B32CFDFF"
+              },
+              {
+                "offset": "B3DC2EC",
+                "absolute": false,
+                "on": "B80100000090",
+                "off": "67E88E2CFDFF",
+                "expected": "67E88E2CFDFF"
+              },
+              {
+                "offset": "B3DCB39",
+                "absolute": false,
+                "on": "B80100000090",
+                "off": "67E84124FDFF",
+                "expected": "67E84124FDFF"
+              },
+              {
+                "offset": "B3DE053",
+                "absolute": false,
+                "on": "B80100000090",
+                "off": "67E8270FFDFF",
+                "expected": "67E8270FFDFF"
+              },
+              {
+                "offset": "B3DF044",
+                "absolute": false,
+                "on": "B80100000090",
+                "off": "67E836FFFCFF",
+                "expected": "67E836FFFCFF"
+              },
+              {
+                "offset": "B3DF9C0",
+                "absolute": false,
+                "on": "B80100000090",
+                "off": "67E8BAF5FCFF",
+                "expected": "67E8BAF5FCFF"
+              }
+            ]
+          }
+        ],
+        "credits": [
+          "zer0day"
+        ]
+      }
+    },
+    {
       "slug": "mario-kart-world",
       "title": "Mario Kart World",
       "id": "PPSA99180",
