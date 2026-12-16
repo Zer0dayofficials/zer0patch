@@ -622,6 +622,1588 @@
                 "expected": "67E8BAF5FCFF"
               }
             ]
+          },
+          {
+            "name": "Kong Punch Instant Charge",
+            "description": "Punch charges instantly.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7963CB0",
+                "absolute": false,
+                "on": "E91B0700FA",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "19643D0",
+                "absolute": false,
+                "on": "B80000803F48898700020000C3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Materials 1 Hit",
+            "description": "Materials break in 1 hit.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "1A737C0",
+                "absolute": false,
+                "on": "E99B0CEFFF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "1964460",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Drop Always",
+            "description": "Enemies always drop an item.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "6CC7160",
+                "absolute": false,
+                "on": "E99B84E9FA",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "1B5F600",
+                "absolute": false,
+                "on": "FF7708FF77108B471850E951D63400",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1EACC60",
+                "absolute": false,
+                "on": "E84BF7EB04595A584885C0E970919B00",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "2865DE0",
+                "absolute": false,
+                "on": "0F84893B50044885D2E9B24F6B00",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "2F1ADA0",
+                "absolute": false,
+                "on": "0F84C9EBE40383F940E9C2B9E303",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6D56770",
+                "absolute": false,
+                "on": "0F86AA2F0100B940000000E9A02F0100",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6D69720",
+                "absolute": false,
+                "on": "85C90F8E47020000FFC9E951000000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6D69780",
+                "absolute": false,
+                "on": "833C8A000F85DD010000E9D1010000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6D69960",
+                "absolute": false,
+                "on": "C704880000000085C90F8FB9FDFFFFC3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6D6C3B0",
+                "absolute": false,
+                "on": "554889E54157E9ABADF5FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Voxel Drops Always",
+            "description": "Voxel always drops rich items.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B92FD0",
+                "absolute": false,
+                "on": "E9BBB627FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6E0E690",
+                "absolute": false,
+                "on": "FF7708E89858000058E9C23C0000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E12360",
+                "absolute": false,
+                "on": "4885C00F84C3000000E952000000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E123C0",
+                "absolute": false,
+                "on": "C70000000000B90000803FE950000000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E12420",
+                "absolute": false,
+                "on": "89480489480889480C894810C3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E13F30",
+                "absolute": false,
+                "on": "554889E54157E99BF0D700",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Elephant Suck/Stock Max",
+            "description": "Suck time, stock and range max.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "77042C0",
+                "absolute": false,
+                "on": "E9CB7671FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6E1B990",
+                "absolute": false,
+                "on": "57E85AAE05005F488B07E951000000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E1B9F0",
+                "absolute": false,
+                "on": "4885C00F84B0F60400E9425E0000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E21840",
+                "absolute": false,
+                "on": "C740703F420F0083786000E950000000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E218A0",
+                "absolute": false,
+                "on": "0F8EFA20010083786063E961B00000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E2C910",
+                "absolute": false,
+                "on": "0F838A700000E925700000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E33940",
+                "absolute": false,
+                "on": "C7406063000000E954000000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E339A0",
+                "absolute": false,
+                "on": "C7405C00008041E9A4EE0000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E42850",
+                "absolute": false,
+                "on": "C7406800002042E944010000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E429A0",
+                "absolute": false,
+                "on": "C740640000804283785000E960050000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E42F10",
+                "absolute": false,
+                "on": "0F8E3A930100E955000000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E42F70",
+                "absolute": false,
+                "on": "C7405000000000E9D4920100",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E5C250",
+                "absolute": false,
+                "on": "C7407901010101C6407D01E940EE0000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E6B0A0",
+                "absolute": false,
+                "on": "66C780810000000101C3",
+                "off": "CCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E767F0",
+                "absolute": false,
+                "on": "554889E54157E9CBDA8800",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "No Rank Damage",
+            "description": "No rank/map damage.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "77C02E0",
+                "absolute": false,
+                "on": "E92BC15AFF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6D6C410",
+                "absolute": false,
+                "on": "C7870002000000000000C3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "No Rain Damage",
+            "description": "Rain deals no damage.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7262F10",
+                "absolute": false,
+                "on": "E96B0CB4FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6DA3B80",
+                "absolute": false,
+                "on": "C3",
+                "off": "CC",
+                "expected": "CC"
+              }
+            ]
+          },
+          {
+            "name": "Hard Mode Off",
+            "description": "Hard mode forced off.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "8D04250",
+                "absolute": false,
+                "on": "E957CB9102",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "B620DAC",
+                "absolute": false,
+                "on": "817F080D89C3010F85272E78FB31C0488907C3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6DA3BE0",
+                "absolute": false,
+                "on": "554889E54156E96B06F601",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "After Game Clear",
+            "description": "Game clear state forced.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "1FCFE90",
+                "absolute": false,
+                "on": "E9AB3DDD04",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6DA3C40",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Emerush Unlock",
+            "description": "Emerush gate forced open.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "6D884C0",
+                "absolute": false,
+                "on": "E90B9B0200",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6DB1FD0",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "SMAA High",
+            "description": "SMAA anti-aliasing high.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "B58FD17",
+                "absolute": false,
+                "on": "EB58",
+                "off": "7458",
+                "expected": "7458"
+              }
+            ]
+          },
+          {
+            "name": "Fly",
+            "description": "Jump, hold stick to climb, release to glide down.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "76A2500",
+                "absolute": false,
+                "on": "E94ADEF703",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "B62034F",
+                "absolute": false,
+                "on": "48833F000F84E72C0DFFE9D239FFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "B613D30",
+                "absolute": false,
+                "on": "488B074883786000E9D368C1FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "B22A610",
+                "absolute": false,
+                "on": "0F842A8A4CFF488B4860E9A188E4FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "B072EC0",
+                "absolute": false,
+                "on": "488B90200100004885D2E911DBF7FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "AFF09E0",
+                "absolute": false,
+                "on": "0F845A2670FF488B5220E9B1E8EBFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "AEAF2A0",
+                "absolute": false,
+                "on": "4885D20F84973D84FFE992FFFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "AEAF240",
+                "absolute": false,
+                "on": "F30F104264F30F59C0E9D2D9F1FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "ADCCC20",
+                "absolute": false,
+                "on": "F30F104A68F30F59C9E9D2FCFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "ADCC900",
+                "absolute": false,
+                "on": "F30F58C1B88FC2F53DE90276C7FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "AA43F10",
+                "absolute": false,
+                "on": "660F6EC80F2FC1E98489D8FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "A7CC8A0",
+                "absolute": false,
+                "on": "0F87FAFCFFFFB88FC2F5BDE930FFFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "A7CC7E0",
+                "absolute": false,
+                "on": "660F6EC00F2F4140E933FFFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "A7CC720",
+                "absolute": false,
+                "on": "0F861A69F2FFF30F114140E930FFFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "A7CC660",
+                "absolute": false,
+                "on": "E9DB69F2FF",
+                "off": "CCCCCCCCCC",
+                "expected": "CCCCCCCCCC"
+              },
+              {
+                "offset": "A7CC5A0",
+                "absolute": false,
+                "on": "B89A99993E660F6EC0E982CFFFFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "A7C9530",
+                "absolute": false,
+                "on": "0F2F41400F86069BF2FFE9619FFEFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "A7B34A0",
+                "absolute": false,
+                "on": "F30F114140E996FBF3FF",
+                "off": "CCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "A6F3040",
+                "absolute": false,
+                "on": "554889E54157E9BBF4FAFC",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Challenge Timer Frozen",
+            "description": "Challenge timer never decreases.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "711DE30",
+                "absolute": false,
+                "on": "E94B95C9FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6DB7380",
+                "absolute": false,
+                "on": "C3",
+                "off": "CC",
+                "expected": "CC"
+              }
+            ]
+          },
+          {
+            "name": "Slow Motion 50%",
+            "description": "Game logic at half speed.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "1EFD070",
+                "absolute": false,
+                "on": "E9BB60ED04",
+                "off": "554889E553",
+                "expected": "554889E553"
+              },
+              {
+                "offset": "6DD3130",
+                "absolute": false,
+                "on": "488B07488B4060488B4018E9B0840000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6DDB5F0",
+                "absolute": false,
+                "on": "8B0085C074052D00008000E940DB0100",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6DF9140",
+                "absolute": false,
+                "on": "898700020000C3",
+                "off": "CCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Swim Speed x3",
+            "description": "Swim speed scale x3.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "D767E0",
+                "absolute": false,
+                "on": "E96B330806",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6DF9B50",
+                "absolute": false,
+                "on": "B80000404048898700020000C3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Sonar Radius Max",
+            "description": "Hand slap sonar radius 50.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "77E4FB0",
+                "absolute": false,
+                "on": "E9FB4B61FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6DF9BB0",
+                "absolute": false,
+                "on": "B80000484248898700020000C3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Clap Sensor Radius Max",
+            "description": "Hand slap sensor radius 50.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "77E5250",
+                "absolute": false,
+                "on": "E95B2162FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6E073B0",
+                "absolute": false,
+                "on": "B80000484248898700020000C3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Snake Glare Long",
+            "description": "Snake glare lasts 3600 frames.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "77E5A20",
+                "absolute": false,
+                "on": "E9EB1962FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6E07410",
+                "absolute": false,
+                "on": "B80000614548898700020000C3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Zebra Tackle Instant Charge",
+            "description": "Zebra tackle charges in 1 frame.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "77E54E0",
+                "absolute": false,
+                "on": "E9EB9062FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6E0E5D0",
+                "absolute": false,
+                "on": "B80000803F48898700020000C3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "HDR On",
+            "description": "HDR output forced on.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "B53BC36",
+                "absolute": false,
+                "on": "B80100000090",
+                "off": "67E84433E7FF",
+                "expected": "67E84433E7FF"
+              },
+              {
+                "offset": "B53BD9E",
+                "absolute": false,
+                "on": "B80100000090",
+                "off": "67E8DC31E7FF",
+                "expected": "67E8DC31E7FF"
+              },
+              {
+                "offset": "B441737",
+                "absolute": false,
+                "on": "B80100000090",
+                "off": "67E843D8F6FF",
+                "expected": "67E843D8F6FF"
+              },
+              {
+                "offset": "B441760",
+                "absolute": false,
+                "on": "B80100000090",
+                "off": "67E81AD8F6FF",
+                "expected": "67E81AD8F6FF"
+              }
+            ]
+          },
+          {
+            "name": "Language Italian",
+            "description": "Game language forced Italian.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "B4495A4",
+                "absolute": false,
+                "on": "E90507000090",
+                "off": "0F84D5010000",
+                "expected": "0F84D5010000"
+              }
+            ]
+          },
+          {
+            "name": "Rumble Triggers On",
+            "description": "DualSense trigger rumble on.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "B3DDEE1",
+                "absolute": false,
+                "on": "B80100000090",
+                "off": "67E89910FDFF",
+                "expected": "67E89910FDFF"
+              },
+              {
+                "offset": "B3DDB67",
+                "absolute": false,
+                "on": "B801000000C3",
+                "off": "E91414FDFF90",
+                "expected": "E91414FDFF90"
+              }
+            ]
+          },
+          {
+            "name": "Stick Deadzone 0",
+            "description": "No stick deadzone.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "B3DC111",
+                "absolute": false,
+                "on": "C5F957C09090",
+                "off": "67E8492DFDFF",
+                "expected": "67E8492DFDFF"
+              },
+              {
+                "offset": "B3DC98F",
+                "absolute": false,
+                "on": "C5F957C09090",
+                "off": "67E8CB24FDFF",
+                "expected": "67E8CB24FDFF"
+              }
+            ]
+          },
+          {
+            "name": "CRT Filter",
+            "description": "CRT grille filter on.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "B4C744F",
+                "absolute": false,
+                "on": "EB4F",
+                "off": "744F",
+                "expected": "744F"
+              },
+              {
+                "offset": "B4C85C8",
+                "absolute": false,
+                "on": "EB43",
+                "off": "7443",
+                "expected": "7443"
+              }
+            ]
+          },
+          {
+            "name": "All Colors Unlocked",
+            "description": "All DK colors unlocked.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B68F70",
+                "absolute": false,
+                "on": "E9538049FE",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6000FC8",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "7B69110",
+                "absolute": false,
+                "on": "E9628049FE",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6001177",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "All Records Unlocked",
+            "description": "All music records unlocked.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B7BB40",
+                "absolute": false,
+                "on": "E95CD648FE",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "60091A1",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Max Hearts",
+            "description": "Max heart containers.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "1183870",
+                "absolute": false,
+                "on": "E95399E804",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "600D1C8",
+                "absolute": false,
+                "on": "48C70707000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Max Bottle Capacity",
+            "description": "Carry 5 of each bottle.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B75FE0",
+                "absolute": false,
+                "on": "E980B349FE",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6011365",
+                "absolute": false,
+                "on": "48C70705000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "7B76180",
+                "absolute": false,
+                "on": "E9A3B349FE",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6011528",
+                "absolute": false,
+                "on": "48C70705000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Emerush Reward Max",
+            "description": "Max Emerush reward points.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B35230",
+                "absolute": false,
+                "on": "E933C44DFE",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6011668",
+                "absolute": false,
+                "on": "48C7079F860100C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Shop Never Sold Out",
+            "description": "Shop items never sell out.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "6E4BDC0",
+                "absolute": false,
+                "on": "E9525A1CFF",
+                "off": "554889E553",
+                "expected": "554889E553"
+              },
+              {
+                "offset": "6011817",
+                "absolute": false,
+                "on": "48C70700000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E4C010",
+                "absolute": false,
+                "on": "E9AF861CFF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "60146C4",
+                "absolute": false,
+                "on": "48C70700000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "6E4C7B0",
+                "absolute": false,
+                "on": "E9200A1DFF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "601D1D5",
+                "absolute": false,
+                "on": "48C70700000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Max Chips Always",
+            "description": "Chips and EmeChips always max.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B7C410",
+                "absolute": false,
+                "on": "E9CD104AFE",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "601D4E2",
+                "absolute": false,
+                "on": "48C7070F270000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Super Jump x3",
+            "description": "Jump three times higher.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "76B0830",
+                "absolute": false,
+                "on": "E9CC4075FA",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "1E04901",
+                "absolute": false,
+                "on": "F30F108700020000E9D38E0000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1E0D7E1",
+                "absolute": false,
+                "on": "B800004040660F6EC8E902040000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1E0DBF1",
+                "absolute": false,
+                "on": "F30F59C1E9A7040000",
+                "off": "CCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1E0E0A1",
+                "absolute": false,
+                "on": "F30F118700020000E9830F0000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1E0F031",
+                "absolute": false,
+                "on": "554889E54157E9FA178A05",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Moon Gravity",
+            "description": "Fall slowly like on the Moon.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "76AED50",
+                "absolute": false,
+                "on": "E9DC8776FA",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "1E17531",
+                "absolute": false,
+                "on": "488B07488B4060E914760000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1E1EB51",
+                "absolute": false,
+                "on": "F30F104040B8EC5138BEE9E1010000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1E1ED41",
+                "absolute": false,
+                "on": "660F6EC8F30F5FC1E953230000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1E210A1",
+                "absolute": false,
+                "on": "F30F114040E9C61F0000",
+                "off": "CCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1E23071",
+                "absolute": false,
+                "on": "554889E54157E9DABC8805",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Climb Turbo x4",
+            "description": "Climb walls four times faster.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "77E3120",
+                "absolute": false,
+                "on": "E97C2267FA",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "1E553A1",
+                "absolute": false,
+                "on": "488B07F30F104018E973480000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1E59C21",
+                "absolute": false,
+                "on": "F30F104820F30F59C1E912050000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1E5A141",
+                "absolute": false,
+                "on": "F30F104810F30F59C1E9C22D0000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1E5CF11",
+                "absolute": false,
+                "on": "B80AD7A33D660F6EC8E9D2050000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "1E5D4F1",
+                "absolute": false,
+                "on": "F30F59C1F30F118700020000C3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Zebra Brake AoE Max",
+            "description": "Brake attack radius 50.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "77E5780",
+                "absolute": false,
+                "on": "E96D1792FA",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "2106EF2",
+                "absolute": false,
+                "on": "B80000484248898700020000C3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Earthquake Actions",
+            "description": "Action hit radius 20.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "77FBD40",
+                "absolute": false,
+                "on": "E9CC48B0FA",
+                "off": "554889E553",
+                "expected": "554889E553"
+              },
+              {
+                "offset": "2300611",
+                "absolute": false,
+                "on": "C787000200000000A041E9A30A2000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "25010C3",
+                "absolute": false,
+                "on": "554889E553E978AC2F05",
+                "off": "CCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Drop Rain x99",
+            "description": "Drops spawn 99 items.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "6CC3AF0",
+                "absolute": false,
+                "on": "E90CD3A3FB",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "2700E01",
+                "absolute": false,
+                "on": "FF7740E81AF75F0058E9E50B2000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "29019F4",
+                "absolute": false,
+                "on": "4885C07405E903632000C3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "2B07D01",
+                "absolute": false,
+                "on": "837800007E06C70063000000C3",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "2D00523",
+                "absolute": false,
+                "on": "554889E54157E9C835FC03",
+                "off": "CCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "FOV 200%",
+            "description": "Extreme field of view.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "B454734",
+                "absolute": false,
+                "on": "E9D89DC7F8909090",
+                "off": "83F847B946000000",
+                "expected": "83F847B946000000"
+              },
+              {
+                "offset": "40CE511",
+                "absolute": false,
+                "on": "BBC8000000B8C8000000E92D623807",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Saturation 300%",
+            "description": "Psychedelic color saturation.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "B4C67FC",
+                "absolute": false,
+                "on": "E9315DBCF890",
+                "off": "FFD3C5FB5AC0",
+                "expected": "FFD3C5FB5AC0"
+              },
+              {
+                "offset": "408C532",
+                "absolute": false,
+                "on": "B800004040C5F96EC0E9CAA24307",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Contrast 200%",
+            "description": "Extreme color contrast.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "B4C67DF",
+                "absolute": false,
+                "on": "E93EB1BEF890",
+                "off": "FFD3C5FB5AC0",
+                "expected": "FFD3C5FB5AC0"
+              },
+              {
+                "offset": "40B1922",
+                "absolute": false,
+                "on": "B800000040C5F96EC0E9BD4E4107",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Ultrawide 32:9",
+            "description": "Forced 3840x1080 ultrawide output.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "B3B23AC",
+                "absolute": false,
+                "on": "E9814934F9",
+                "off": "83F802753A",
+                "expected": "83F802753A"
+              },
+              {
+                "offset": "46F6D32",
+                "absolute": false,
+                "on": "68000F0000588945E8E9320B2000",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "48F7872",
+                "absolute": false,
+                "on": "6838040000588945ECE9971477FF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "4068D17",
+                "absolute": false,
+                "on": "31DBFFC3E991963407",
+                "off": "CCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "B3B2A2E",
+                "absolute": false,
+                "on": "E9BF1E71F9",
+                "off": "83F802753C",
+                "expected": "83F802753C"
+              },
+              {
+                "offset": "4AC48F2",
+                "absolute": false,
+                "on": "68000F0000588945D4E992400F00",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "4BB8992",
+                "absolute": false,
+                "on": "6838040000588945D8E977234DFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "408AD17",
+                "absolute": false,
+                "on": "31DBFFC3E9137D3207",
+                "off": "CCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "B4548BD",
+                "absolute": false,
+                "on": "E9EFB60AF990909090",
+                "off": "83F8028B45EC8B4DF0",
+                "expected": "83F8028B45EC8B4DF0"
+              },
+              {
+                "offset": "44FFFB1",
+                "absolute": false,
+                "on": "B8000F0000B938040000E9F8B1BCFF",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "40CB1B8",
+                "absolute": false,
+                "on": "B201E90A973807",
+                "off": "CCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "All Bananza Forms",
+            "description": "All Bananza forms unlocked.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B67840",
+                "absolute": false,
+                "on": "E9EB6D2AFF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6E0E630",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "All Outfits Unlocked",
+            "description": "All ties, jeans and Pauline outfits.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B37EE0",
+                "absolute": false,
+                "on": "E95BAB34FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6E82A40",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "7B38080",
+                "absolute": false,
+                "on": "E91BAA34FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6E82AA0",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "7B38220",
+                "absolute": false,
+                "on": "E9DBA834FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6E82B00",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "All Elder Trials Clear",
+            "description": "All elder trials count as clear.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B64AC0",
+                "absolute": false,
+                "on": "E92BE331FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6E82DF0",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "7B64BD0",
+                "absolute": false,
+                "on": "E9ABE631FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6E83280",
+                "absolute": false,
+                "on": "48C70705000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "All Collection Hints Open",
+            "description": "Banana and fossil hints always open.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "7B58290",
+                "absolute": false,
+                "on": "E9ABB032FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6E83340",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "7B60930",
+                "absolute": false,
+                "on": "E96B2A32FF",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6E833A0",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              }
+            ]
+          },
+          {
+            "name": "Transform Without Adrenaline",
+            "description": "Bananza starts with no adrenaline.",
+            "type": "checkbox",
+            "memory": [
+              {
+                "offset": "DB2670",
+                "absolute": false,
+                "on": "E96B0C0D06",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "6E832E0",
+                "absolute": false,
+                "on": "48C70701000000C3",
+                "off": "CCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCC"
+              },
+              {
+                "offset": "7913CA0",
+                "absolute": false,
+                "on": "E9EBE5D403",
+                "off": "554889E541",
+                "expected": "554889E541"
+              },
+              {
+                "offset": "B662290",
+                "absolute": false,
+                "on": "488B074885C0740AC7809800000000004042554889E54157E9F9192BFC",
+                "off": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+                "expected": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+              }
+            ]
           }
         ],
         "credits": [
